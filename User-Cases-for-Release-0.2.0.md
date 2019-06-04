@@ -3,6 +3,7 @@
 ## Getting Help from Sans
 1. Finish Sans options for End of Day Dialog Tree "Pendrive"
 1. Choose "Visit Sans" Option from Free Morning
+1. Lock Custom Dialog from Free Morning to appear again
 
 ## Getting Help from Alphys 
 1. Finish Alphys options for End of Day Dialog Tree "Pendrive"
